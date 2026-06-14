@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <meta name="description"
+    content="Tharun Shree B – Data Scientist & ML Engineer. Transforming raw data into intelligent solutions." />
+  <meta name="keywords" content="Tharun Shree, Data Scientist, Machine Learning, Python, SQL, Power BI, Portfolio" />
+  <meta property="og:title" content="Tharun Shree B – Data Scientist" />
+  <meta property="og:description" content="Transforming Raw Data Into Intelligent Solutions" />
+  <meta property="og:image" content="photo_suit.png" />
+  <title>Tharun Shree B — Data Scientist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Outfit:wght@300;400;500;600&family=Fira+Code:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="ld-name">TS</div>
+    <div class="ld-bar">
+      <div class="ld-fill"></div>
+    </div>
+    <div class="ld-sub">Loading Portfolio</div>
+  </div>
+
+  <!-- CURSOR -->
+  <div id="cur-dot"></div>
+  <div id="cur-ring"></div>
+
+  <!-- CANVAS BG -->
+  <canvas id="bg"></canvas>
+
+  <!-- ======= NAV ======= -->
+  <nav id="nav">
+    <div class="nav-logo">Tharun Shree</div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="act">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#certs">Certs</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="./files/THARUNSHREE_RESUME.pdf" download class="nav-cta">Download CV</a>
+      <button class="ham" id="ham" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ======= HERO ======= -->
+  <section id="home">
+    <div class="hero-wrap">
+      <div class="hero-left">
+        <div class="hero-eyebrow">Available for Opportunities</div>
+        <h1 class="hero-h1">
+          THARUN<br />
+          <span class="gold">SHREE</span>
+        </h1>
+        <div class="hero-role">
+          <span class="prefix">→</span>
+          <span id="typed"></span><span class="cursor">|</span>
+        </div>
+        <p class="hero-bio">Aspiring Data Scientist skilled in Python, SQL, Power BI & Machine Learning — transforming
+          raw data into intelligent solutions that drive real business impact.</p>
+        <div class="hero-btns">
+          <a href="#projects" class="btn-gold">View My Work <svg width="14" height="14" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2.5">
+              <path d="M5 12h14M12 5l7 7-7 7" />
+            </svg></a>
+          <a href="#contact" class="btn-ghost">Hire Me</a>
+        </div>
+        <div class="hero-socials">
+          <a href="http://www.linkedin.com/in/tharunshree" target="_blank" class="soc" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7H10v-7a6 6 0 0 1 6-6zM2 9h4v12H2z" />
+              <circle cx="4" cy="4" r="2" />
+            </svg>
+          </a>
+          <a href="https://github.com/tharunshree13" target="_blank" class="soc" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+            </svg>
+          </a>
+          <a href="mailto:b.tharun066@gmail.com" class="soc" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="4" width="20" height="16" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="photo-frame">
+          <div class="photo-bg"></div>
+          <img src="./img/file_00000000a660720b8dfcffd9072322ce.png" alt="Tharun Shree B" class="photo-img" />
+          <div class="photo-badge">
+            <span class="pb-val">99.52%</span>
+            <span class="pb-lbl">Model Accuracy</span>
+          </div>
+          <div class="photo-badge2">
+            <span class="pb-val">4+</span>
+            <span class="pb-lbl">Live Projects</span>
+          </div>
+          <div class="corner-deco tl"></div>
+          <div class="corner-deco br"></div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ======= ABOUT ======= -->
+  <section id="about">
+    <div class="wrap">
+      <div class="about-grid">
+        <div class="about-img-col rev left">
+          <div class="about-img-wrap">
+            <img src="./img/ChatGPT Image Jun 7, 2026, 04_00_24 PM.png" alt="Tharun Shree B" />
+            <div class="about-img-overlay"></div>
+            <div class="about-img-caption">
+              <h4>Tharun Shree B</h4>
+              <p>B.E – AI & Data Science · 2026</p>
+            </div>
+          </div>
+        </div>
+        <div class="about-content rev right">
+          <span class="sec-tag">01 / About Me</span>
+          <h2 class="sec-h2">Turning Data Into<br />Decisions</h2>
+          <div class="sec-line"></div>
+          <br />
+          <p class="about-p">Aspiring <strong>Data Scientist</strong> from <strong>Vinayaka Mission's Engineering
+              College, Salem</strong> — graduating 2026 with a CGPA of 7.5. Skilled in <strong>Python, SQL, Power
+              BI,</strong> and <strong>Machine Learning</strong> with hands-on experience building real-world models and
+            dashboards.</p>
+          <p class="about-p">Experienced in EDA, ETL pipelines, Feature Engineering, Predictive Analytics, and Model
+            Evaluation. Passionate about building <strong>intelligent, data-driven solutions</strong> that solve real
+            problems.</p>
+          <div class="kpis">
+            <div class="kpi"><span class="kpi-n" data-t="4">0</span>
+              <div class="kpi-l">Projects</div>
+            </div>
+            <div class="kpi"><span class="kpi-n" data-t="2">0</span>
+              <div class="kpi-l">Internships</div>
+            </div>
+            <div class="kpi"><span class="kpi-n" data-t="25">0</span>
+              <div class="kpi-l">Skills</div>
+            </div>
+            <div class="kpi"><span class="kpi-n" data-t="4">0</span>
+              <div class="kpi-l">Certificates</div>
+            </div>
+          </div>
+          <div class="chips">
+            <span class="chip">Python</span><span class="chip">SQL</span><span class="chip">Power BI</span>
+            <span class="chip">XGBoost</span><span class="chip">Scikit-Learn</span><span class="chip">Pandas</span>
+            <span class="chip">NumPy</span><span class="chip">EDA</span><span class="chip">Deep Learning</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= SKILLS ======= -->
+  <section id="skills">
+    <div class="wrap">
+      <span class="sec-tag rev">02 / Technical Skills</span>
+      <h2 class="sec-h2 rev">Core Strengths</h2>
+      <div class="sec-line rev"></div>
+      <br /><br />
+      <div class="skills-layout rev">
+        <div class="skills-sidebar">
+          <p style="font-size:13px;color:var(--muted);line-height:1.7;margin-bottom:20px">A curated skill set built
+            through real projects, internships, and continuous learning.</p>
+          <div class="sk-tabs">
+            <button class="sk-tab active" data-panel="prog"><span class="tab-icon">⌨</span>Programming</button>
+            <button class="sk-tab" data-panel="analytics"><span class="tab-icon">📊</span>Data Analytics</button>
+            <button class="sk-tab" data-panel="ml"><span class="tab-icon">🤖</span>Machine Learning</button>
+            <button class="sk-tab" data-panel="libs"><span class="tab-icon">📦</span>Libraries</button>
+            <button class="sk-tab" data-panel="tools"><span class="tab-icon">🛠</span>Tools</button>
+          </div>
+        </div>
+        <div class="sk-panels">
+          <div class="sk-panel active" id="p-prog">
+            <div class="skill-rows">
+              <div class="skill-row">
+                <div class="skill-row-top"><span class="skill-row-name">Python</span><span
+                    class="skill-row-pct">90%</span></div>
+                <div class="bar-bg">
+                  <div class="bar-fg" data-w="90"></div>
+                </div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-row-top"><span class="skill-row-name">SQL</span><span class="skill-row-pct">85%</span>
+                </div>
+                <div class="bar-bg">
+                  <div class="bar-fg" data-w="85"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="sk-panel" id="p-analytics">
+            <div class="skill-rows">
+              <div class="skill-row">
+                <div class="skill-row-top"><span class="skill-row-name">Power BI</span><span
+                    class="skill-row-pct">88%</span></div>
+                <div class="bar-bg">
+                  <div class="bar-fg" data-w="88"></div>
+                </div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-row-top"><span class="skill-row-name">Excel</span><span
+                    class="skill-row-pct">82%</span></div>
+                <div class="bar-bg">
+                  <div class="bar-fg" data-w="82"></div>
+                </div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-row-top"><span class="skill-row-name">EDA</span><span class="skill-row-pct">90%</span>
+                </div>
+                <div class="bar-bg">
+                  <div class="bar-fg" data-w="90"></div>
+                </div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-row-top"><span class="skill-row-name">Data Visualization</span><span
+                    class="skill-row-pct">87%</span></div>
+                <div class="bar-bg">
+                  <div class="bar-fg" data-w="87"></div>
+                </div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-row-top"><span class="skill-row-name">Statistical Analysis</span><span
+                    class="skill-row-pct">80%</span></div>
+                <div class="bar-bg">
+                  <div class="bar-fg" data-w="80"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="sk-panel" id="p-ml">
+            <div class="skill-rows">
+              <div class="skill-row">
+                <div class="skill-row-top"><span class="skill-row-name">XGBoost</span><span
+                    class="skill-row-pct">87%</span></div>
+                <div class="bar-bg">
+                  <div class="bar-fg" data-w="87"></div>
+                </div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-row-top"><span class="skill-row-name">Random Forest</span><span
+                    class="skill-row-pct">83%</span></div>
+                <div class="bar-bg">
+                  <div class="bar-fg" data-w="83"></div>
+                </div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-row-top"><span class="skill-row-name">Feature Engineering</span><span
+                    class="skill-row-pct">88%</span></div>
+                <div class="bar-bg">
+                  <div class="bar-fg" data-w="88"></div>
+                </div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-row-top"><span class="skill-row-name">SMOTE / Imbalanced Data</span><span
+                    class="skill-row-pct">85%</span></div>
+                <div class="bar-bg">
+                  <div class="bar-fg" data-w="85"></div>
+                </div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-row-top"><span class="skill-row-name">Model Evaluation</span><span
+                    class="skill-row-pct">86%</span></div>
+                <div class="bar-bg">
+                  <div class="bar-fg" data-w="86"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="sk-panel" id="p-libs">
+            <div class="tag-cloud">
+              <span class="sk-tag">Pandas</span><span class="sk-tag">NumPy</span>
+              <span class="sk-tag">Matplotlib</span><span class="sk-tag">Seaborn</span>
+              <span class="sk-tag">Scikit-Learn</span><span class="sk-tag">OpenCV</span>
+              <span class="sk-tag">PyTorch</span><span class="sk-tag">YOLOv5/v8</span>
+            </div>
+          </div>
+          <div class="sk-panel" id="p-tools">
+            <div class="tag-cloud">
+              <span class="sk-tag">Git</span><span class="sk-tag">GitHub</span>
+              <span class="sk-tag">VS Code</span><span class="sk-tag">Jupyter</span>
+              <span class="sk-tag">Power Query</span><span class="sk-tag">DAX</span>
+              <span class="sk-tag">Excel</span><span class="sk-tag">Kaggle</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= PROJECTS ======= -->
+  <section id="projects">
+    <div class="wrap">
+      <div class="proj-header">
+        <div>
+          <span class="sec-tag rev">03 / Projects</span>
+          <h2 class="sec-h2 rev">What I've Built</h2>
+          <div class="sec-line rev"></div>
+        </div>
+        <a href="https://github.com/tharunshree13" target="_blank" class="proj-all rev">View All on GitHub →</a>
+      </div>
+      <div class="proj-grid">
+
+        <!-- Featured: Intelligent Video Surveillance -->
+        <div class="proj-card featured rev">
+          <span class="feat-badge">★ Featured</span>
+          <div class="feat-left">
+            <div class="proj-num">04 / 04</div>
+            <span class="proj-icon">🎥</span>
+            <h3 class="proj-title">Intelligent Video Surveillance</h3>
+            <p class="proj-desc">Real-time vehicle detection and speed tracking using Deep Learning & Computer Vision —
+              without physical road sensors. Presented at a National Level Conference.</p>
+            <div class="proj-feats">
+              <span>✓ YOLOv5/v8 Object Detection</span>
+              <span>✓ DeepSORT Vehicle Tracking</span>
+              <span>✓ Real-time Speed Estimation</span>
+              <span>✓ Zero Physical Sensors</span>
+            </div>
+            <div class="proj-stack">
+              <span class="p-badge">Python</span><span class="p-badge">YOLOv5/v8</span>
+              <span class="p-badge">OpenCV</span><span class="p-badge">PyTorch</span><span
+                class="p-badge">DeepSORT</span>
+            </div>
+            <div class="proj-links-row">
+              <a href="https://github.com/tharunshree13/object-detection-speed-tracking-" target="_blank"
+                class="p-link">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                </svg>
+                GitHub
+              </a>
+            </div>
+          </div>
+          <div class="feat-right">
+            <div class="feat-stats">
+              <div class="feat-stat-item">
+                <div class="fsi-lbl">Conference</div>
+                <div class="fsi-val">National Level</div>
+              </div>
+              <div class="feat-stat-item">
+                <div class="fsi-lbl">Detection Model</div>
+                <div class="fsi-val">YOLOv5/v8</div>
+              </div>
+              <div class="feat-stat-item">
+                <div class="fsi-lbl">Tracking</div>
+                <div class="fsi-val">DeepSORT</div>
+              </div>
+              <div class="feat-stat-item">
+                <div class="fsi-lbl">Domain</div>
+                <div class="fsi-val">Computer Vision</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Credit Card Fraud -->
+        <div class="proj-card rev" style="--d:.1s">
+          <div class="proj-num">01 / 04</div>
+          <span class="proj-icon">💳</span>
+          <h3 class="proj-title">Credit Card Fraud Detection</h3>
+          <p class="proj-desc">XGBoost model with SMOTE oversampling on a highly imbalanced Kaggle dataset. Achieved
+            99.52% accuracy and 86.73% recall.</p>
+          <div class="proj-feats">
+            <span>✓ 99.52% Accuracy</span>
+            <span>✓ 86.73% Recall</span>
+            <span>✓ SMOTE Oversampling</span>
+          </div>
+          <div class="proj-stack">
+            <span class="p-badge">Python</span><span class="p-badge">XGBoost</span>
+            <span class="p-badge">SMOTE</span><span class="p-badge">Scikit-Learn</span>
+          </div>
+          <div class="proj-links-row">
+            <a href="https://github.com/tharunshree13/Credit-Card-Fraud-Detection" target="_blank" class="p-link">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+              </svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Crypto -->
+        <div class="proj-card rev" style="--d:.2s">
+          <div class="proj-num">02 / 04</div>
+          <span class="proj-icon">₿</span>
+          <h3 class="proj-title">Crypto Currency Market Analysis</h3>
+          <p class="proj-desc">In-depth EDA and visualization of cryptocurrency market data — price trends,
+            correlations, trading volume and actionable insights.</p>
+          <div class="proj-feats">
+            <span>✓ Trend & Correlation Analysis</span>
+            <span>✓ Market Insights</span>
+            <span>✓ Interactive Visualizations</span>
+          </div>
+          <div class="proj-stack">
+            <span class="p-badge">Python</span><span class="p-badge">Pandas</span>
+            <span class="p-badge">Matplotlib</span><span class="p-badge">Seaborn</span>
+          </div>
+          <div class="proj-links-row">
+            <a href="https://github.com/tharunshree13/Crypto-Currency-Market-Analysis" target="_blank" class="p-link">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+              </svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- Zepto -->
+        <div class="proj-card rev" style="--d:.3s">
+          <div class="proj-num">03 / 04</div>
+          <span class="proj-icon">⚡</span>
+          <h3 class="proj-title">Zepto Sales Analysis Dashboard</h3>
+          <p class="proj-desc">Interactive Power BI dashboard for Q1 2025 — 1,000+ orders, KPI tracking, customer
+            behavior analysis, revenue growth insights.</p>
+          <div class="proj-feats">
+            <span>✓ KPI Dashboard</span>
+            <span>✓ Revenue & Sales Trends</span>
+            <span>✓ DAX Measures</span>
+          </div>
+          <div class="proj-stack">
+            <span class="p-badge">Power BI</span><span class="p-badge">Power Query</span><span
+              class="p-badge">DAX</span>
+          </div>
+          <div class="proj-links-row">
+            <a href="https://github.com/tharunshree13/PowerBi-Project-" target="_blank" class="p-link">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+              </svg>
+              GitHub
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= EXPERIENCE ======= -->
+  <section id="experience">
+    <div class="wrap">
+      <span class="sec-tag rev">04 / Experience & Education</span>
+      <h2 class="sec-h2 rev">My Journey</h2>
+      <div class="sec-line rev"></div>
+      <div class="exp-layout">
+
+        <!-- Left: Internships + Training -->
+        <div>
+          <div class="exp-col-title">Work Experience</div>
+          <div class="timeline">
+            <div class="tl-item rev left">
+              <div class="tl-dot"></div>
+              <div class="tl-card">
+                <div class="tl-top">
+                  <span class="tl-company">Novi Tech</span>
+                  <span class="tl-period">July 2025</span>
+                  <span class="tl-status done">Completed</span>
+                </div>
+                <div class="tl-role">Machine Learning Intern</div>
+                <ul class="tl-tasks">
+                  <li>Built ML models using classification & regression techniques</li>
+                  <li>Applied Feature Engineering & Hyperparameter Tuning</li>
+                  <li>Evaluated model performance for accuracy & reliability</li>
+                </ul>
+              </div>
+            </div>
+            <div class="tl-item rev left" style="--d:.15s">
+              <div class="tl-dot"></div>
+              <div class="tl-card">
+                <div class="tl-top">
+                  <span class="tl-company">Novi Tech</span>
+                  <span class="tl-period">June 2025</span>
+                  <span class="tl-status done">Completed</span>
+                </div>
+                <div class="tl-role">Data Analytics Intern</div>
+                <ul class="tl-tasks">
+                  <li>Performed Data Cleaning, EDA & Visualization</li>
+                  <li>Used Python, SQL, Excel & Power BI on real datasets</li>
+                  <li>Generated actionable business insights & reports</li>
+                </ul>
+              </div>
+            </div>
+            <div class="tl-item rev left" style="--d:.3s">
+              <div class="tl-dot"></div>
+              <div class="tl-card">
+                <div class="tl-top">
+                  <span class="tl-company">PySpiders</span>
+                  <span class="tl-period">Ongoing</span>
+                  <span class="tl-status ongoing">Active</span>
+                </div>
+                <div class="tl-role">Data Science Intern</div>
+                <ul class="tl-tasks">
+                  <li>Advanced Python, SQL, Statistics & ML modules</li>
+                  <li>Building real-world Data Analytics & ML projects</li>
+                </ul>
+                <div class="tl-modules">
+                  <span class="tl-mod">Python</span><span class="tl-mod">SQL</span><span class="tl-mod">Excel</span>
+                  <span class="tl-mod">Statistics</span><span class="tl-mod">ML</span><span class="tl-mod">Web
+                    Scraping</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Education -->
+        <div>
+          <div class="exp-col-title">Education</div>
+          <div class="timeline">
+            <div class="tl-item rev right">
+              <div class="tl-dot"></div>
+              <div class="tl-card">
+                <div class="tl-top">
+                  <span class="tl-company">VMKV Engineering College</span>
+                  <span class="tl-period">2022 – 2026</span>
+                  <span class="tl-status done">Completed</span>
+                </div>
+                <div class="tl-role">B.E – Artificial Intelligence & Data Science</div>
+                <ul class="tl-tasks">
+                  <li>Salem, Tamil Nadu</li>
+                  <li>it's the starting point of my journey toward innovation, learning, and professional excellence.
+                  </li>
+
+                </ul>
+                <div class="tl-cgpa">
+                  <span class="tl-cgpa-n">7.5</span>
+                  <span class="tl-cgpa-l">/ 10 CGPA</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= CERTIFICATES ======= -->
+  <section id="certs">
+    <div class="wrap">
+      <span class="sec-tag rev">05 / Certifications</span>
+      <h2 class="sec-h2 rev">Achievements</h2>
+      <div class="sec-line rev"></div>
+      <div class="certs-grid">
+        <div class="cert-card rev" style="--d:.05s">
+          <span class="cert-icon">🏆</span>
+          <div class="cert-title">Intelligent Video Surveillance</div>
+          <div class="cert-issuer">National Level Conference Presentation</div>
+          <span class="cert-badge">April 2025</span>
+        </div>
+        <div class="cert-card rev" style="--d:.15s">
+          <span class="cert-icon">🌿</span>
+          <div class="cert-title">Green Skills & Artificial Intelligence</div>
+          <div class="cert-issuer">Edunet Foundation · AICTE · Shell India</div>
+          <span class="cert-badge">Jan 2025</span>
+        </div>
+        <div class="cert-card rev" style="--d:.25s">
+          <span class="cert-icon">🤖</span>
+          <div class="cert-title">Explore Machine Learning Using Python</div>
+          <div class="cert-issuer">Infosys Springboard</div>
+          <span class="cert-badge">Jul 2024</span>
+        </div>
+        <div class="cert-card rev" style="--d:.35s">
+          <span class="cert-icon">🐍</span>
+          <div class="cert-title">Python For Data Science</div>
+          <div class="cert-issuer">Infosys Springboard</div>
+          <span class="cert-badge">Jul 2024</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= RESUME ======= -->
+  <section id="resume">
+    <div class="wrap">
+      <span class="sec-tag rev" style="text-align:center;display:block">06 / Resume</span>
+      <h2 class="sec-h2 rev" style="text-align:center">Download My CV</h2>
+      <div class="sec-line rev" style="margin:16px auto 0"></div>
+      <div class="resume-spotlight rev">
+        <span class="resume-doc-icon">📄</span>
+        <h3>Tharun Shree B — Resume</h3>
+        <p>Data Scientist · Data Analyst · Machine Learning Engineer</p>
+        <p class="resume-updated">Last Updated: June 2026</p>
+        <div class="resume-btns">
+          <a href="./files/THARUNSHREE_RESUME.pdf" target="_blank" class="btn-gold">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+              <circle cx="12" cy="12" r="3" />
+            </svg>
+            View Resume
+          </a>
+          <a href="./files/THARUNSHREE_RESUME.pdf" download class="btn-ghost">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg>
+            Download CV
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= CONTACT ======= -->
+  <section id="contact">
+    <div class="wrap">
+      <span class="sec-tag rev">07 / Contact</span>
+      <h2 class="sec-h2 rev">Let's Work Together</h2>
+      <div class="sec-line rev"></div>
+      <div class="contact-wrap">
+        <div class="contact-left rev left">
+          <img src="./img/file_00000000bebc7209915af43c30ed1629.png" alt="Tharun Shree B" class="contact-photo" />
+          <h3>Tharun Shree B</h3>
+          <p>Open to Data Scientist, Data Analyst, and Machine Learning Intern roles. Let's build something impactful
+            together.</p>
+          <div class="contact-items">
+            <a href="mailto:b.tharun066@gmail.com" class="c-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+              b.tharun066@gmail.com
+            </a>
+            <a href="tel:+917418697934" class="c-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.38 2 2 0 0 1 3.6 1.21h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.07 6.07l.95-.95a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              +91 7418697934
+            </a>
+            <a href="http://www.linkedin.com/in/tharunshree" target="_blank" class="c-item">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7H10v-7a6 6 0 0 1 6-6zM2 9h4v12H2z" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+              linkedin.com/in/tharunshree
+            </a>
+            <a href="https://github.com/tharunshree13" target="_blank" class="c-item">
+              <svg viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+              </svg>
+              github.com/tharunshree13
+            </a>
+            <div class="c-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              Tiruvannamalai, Tamil Nadu
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-box rev right">
+          <div class="success-box" id="successBox">
+            <span>✓</span> Thank you for reaching out. Tharun Shree will reply soon!
+          </div>
+          <div class="form-row">
+            <div class="f-group">
+              <input type="text" id="fn" placeholder="Your Name" name="name" class="f-input" />
+              <span class="f-err" id="fn-err"></span>
+            </div>
+            <div class="f-group">
+              <input type="email" id="fe" placeholder="Your Email" name="email" class="f-input" />
+              <span class="f-err" id="fe-err"></span>
+            </div>
+          </div>
+          <div class="f-group">
+            <input type="text" id="fs" placeholder="Subject" name="subject" class="f-input" />
+            <span class="f-err" id="fs-err"></span>
+          </div>
+          <div class="f-group">
+            <textarea id="fm" rows="5" placeholder="Your Message" name="message" class="f-input"></textarea>
+            <span class="f-err" id="fm-err"></span>
+          </div>
+          <button class="btn-gold" style="width:100%;justify-content:center" id="sendBtn" onclick="submitForm()">
+            <span id="sendTxt">Send Message</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <line x1="22" y1="2" x2="11" y2="13" />
+              <polygon points="22 2 15 22 11 13 2 9 22 2" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= FOOTER ======= -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">THARUN SHREE B</div>
+      <div class="footer-copy">© 2026 · Data Scientist Portfolio</div>
+      <div class="footer-tech">Built with HTML · CSS · JavaScript</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+  <script src="./script.js"></script>
+</body>
+
+</html>
